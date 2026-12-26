@@ -52,24 +52,3 @@ Open [localhost:3000](http://localhost:3000) or the address printed by Next.js. 
 | `npm run typecheck` | Check TypeScript without emitting files |
 | `npm run build` then `npm start` | Run a production build with the Next.js server |
 | `npm run build:static` | Generate the static site in `out/` and check the sitemap and canonical URLs |
-
-## How it works
-
-The interface uses Next.js, React, TypeScript and Tailwind CSS. The wallpaper itself is drawn with Canvas 2D.
-
-- [Syntax highlighting](lib/syntax.ts) combines language detection with Highlight.js grammars for 28 languages. Short snippets sometimes need a manual selection.
-- [The design settings](lib/design.ts) include 12 palettes, screen presets and sample code.
-- [The editor renderer](lib/editor.ts) draws the window around the code. [The layout logic](lib/editor-layout.ts) handles wrapping and sizing.
-- [The wallpaper renderer](lib/wallpaper.ts) uses the same scene for the preview and the exported image, so you can make a 4K wallpaper on a smaller display.
-
-## Deploy to Netlify
-
-Connect the repository to Netlify. [netlify.toml](netlify.toml) sets the build command to `npm run build:static` and the publish directory to `out`.
-
-The build uses Netlify’s production `URL` for the sitemap, canonical links and sharing previews. Set `SITE_URL` to override it. Outside Netlify the default is `https://codebloom.netlify.app`.
-
-For [Google Search Console](https://search.google.com/search-console/) verification, set `GOOGLE_SITE_VERIFICATION` to the HTML tag’s `content` value, rebuild and submit `sitemap.xml`.
-
-## Credits
-
-The interface adapts [Animated Tabs](https://ui.aceternity.com/components/tabs) and [Dot Backgrounds](https://ui.aceternity.com/components/grid-and-dot-backgrounds) from Aceternity UI and [Decrypted Text](https://reactbits.dev/text-animations/decrypted-text) from React Bits. See the [third-party notices](public/licenses) for React Bits, Highlight.js and the bundled fonts.
