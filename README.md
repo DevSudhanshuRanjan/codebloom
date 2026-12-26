@@ -1,6 +1,6 @@
 # Codebloom
 
-Turn a piece of code you’re proud of into a wallpaper for your desktop, laptop, tablet or phone. Paste a snippet, pick a theme and download an image at your screen’s resolution.
+Turn a piece of code you’re proud of into a wallpaper for your desktop, laptop, tablet or phone. Paste a snippet into [Codebloom](https://codeblooom.netlify.app/), pick a theme and download an image at your screen’s resolution.
 
 ![Codebloom home page with a gallery of five code wallpapers](docs/screenshots/home.png)
 
