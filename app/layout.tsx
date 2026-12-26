@@ -7,7 +7,9 @@ import "./globals.css";
 export const metadata: Metadata = {
   metadataBase: site,
   applicationName: "Codebloom",
-  verification: { google: process.env.GOOGLE_SITE_VERIFICATION },
+  verification: {
+    google: process.env.GOOGLE_SITE_VERIFICATION || "FXyOWYhDgdmButgU8RmXEAxCf6wR15gLhDJm7wav314",
+  },
 };
 
 export const viewport: Viewport = { themeColor: "#101113" };
